@@ -1,0 +1,132 @@
+﻿{% load static %}
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Избранное - SPORTSTYLE</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+    <header class="page-header">
+        <input type="checkbox" id="menu-toggle">
+        <div class="header-content">
+            <div class="logo">
+                <a href="/"><span>SPORT</span><span>STYLE</span></a>
+            </div>
+            <label for="menu-toggle" class="menu-icon">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+            <nav class="main-nav">
+                <ul class="nav-list">
+                    <li><a href="/">Главная</a></li>
+                    <li><a href="/catalog/">Каталог</a></li>
+                    <li><a href="/favorites/">Избранное</a></li>
+                    <li><a href="/auth/register/">Регистрация</a></li>
+                    <li><a href="/about/">О нас</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="container">
+        <h2 class="section-title">Избранные товары</h2>
+        <div class="products-grid">
+            <div class="product-card">
+                <img src="{% static 'images/hoodie-black.jpg' %}" alt="Худи оверсайз">
+                <div class="product-info">
+                    <h3>Худи оверсайз</h3>
+                    <p>Черное, 100% хлопок</p>
+                    <div class="price">3 990 ₽</div>
+                </div>
+                <div class="like-dislike-buttons">
+                    <button class="like-btn"><span class="like-icon">👍</span><span class="like-count">0</span></button>
+                    <button class="dislike-btn"><span class="dislike-icon">👎</span></button>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="{% static 'images/sneakers-white.jpg' %}" alt="Кроссовки Nike">
+                <div class="product-info">
+                    <h3>Кроссовки Nike</h3>
+                    <p>Белые, для бега</p>
+                    <div class="price">5 990 ₽</div>
+                </div>
+                <div class="like-dislike-buttons">
+                    <button class="like-btn"><span class="like-icon"></span><span class="like-count">0</span></button>
+                    <button class="dislike-btn"><span class="dislike-icon">👎</span></button>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="{% static 'images/tshirt-white.jpg' %}" alt="Футболка с принтом">
+                <div class="product-info">
+                    <h3>Футболка с принтом</h3>
+                    <p>Белая, дышащая ткань</p>
+                    <div class="price">1 990 ₽</div>
+                </div>
+                <div class="like-dislike-buttons">
+                    <button class="like-btn"><span class="like-icon"></span><span class="like-count">0</span></button>
+                    <button class="dislike-btn"><span class="dislike-icon">👎</span></button>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="{% static 'images/pants-grey.jpg' %}" alt="Тренировочные штаны">
+                <div class="product-info">
+                    <h3>Тренировочные штаны</h3>
+                    <p>Серые, с карманами</p>
+                    <div class="price">2 990 ₽</div>
+                </div>
+                <div class="like-dislike-buttons">
+                    <button class="like-btn"><span class="like-icon"></span><span class="like-count">0</span></button>
+                    <button class="dislike-btn"><span class="dislike-icon">👎</span></button>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="{% static 'images/jacket-blue.jpg' %}" alt="Ветровка Nike">
+                <div class="product-info">
+                    <h3>Ветровка Nike</h3>
+                    <p>Синяя, непродуваемая</p>
+                    <div class="price">4 990 ₽</div>
+                </div>
+                <div class="like-dislike-buttons">
+                    <button class="like-btn"><span class="like-icon">👍</span><span class="like-count">0</span></button>
+                    <button class="dislike-btn"><span class="dislike-icon">👎</span></button>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="{% static 'images/leggings-black.jpg' %}" alt="Леггинсы">
+                <div class="product-info">
+                    <h3>Леггинсы</h3>
+                    <p>Черные, с высокой талией</p>
+                    <div class="price">2 490 ₽</div>
+                </div>
+                <div class="like-dislike-buttons">
+                    <button class="like-btn"><span class="like-icon"></span><span class="like-count">0</span></button>
+                    <button class="dislike-btn"><span class="dislike-icon">👎</span></button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="page-footer">
+        <p>&copy; 2026 SPORTSTYLE. Все права защищены.</p>
+    </footer>
+
+    <a href="#" class="to-top"></a>
+
+    <script>
+        document.querySelectorAll('.like-btn').forEach(function(btn) {
+            btn.addEventListener('click', function() {
+                this.classList.toggle('active');
+                var count = this.querySelector('.like-count');
+                if (this.classList.contains('active')) {
+                    count.textContent = parseInt(count.textContent) + 1;
+                } else {
+                    count.textContent = parseInt(count.textContent) - 1;
+                }
+            });
+        });
+    </script>
+</body>
+</html>

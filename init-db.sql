@@ -1,0 +1,4 @@
+CREATE DATABASE auth_db;
+CREATE DATABASE catalog_db;
+CREATE DATABASE like_db;
+CREATE DATABASE notification_db;

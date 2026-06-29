@@ -1,0 +1,76 @@
+﻿{% load static %}
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SPORTSTYLE - Главная</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+    <header class="page-header">
+        <input type="checkbox" id="menu-toggle">
+        <div class="header-content">
+            <div class="logo">
+                <a href="/"><span>SPORT</span><span>STYLE</span></a>
+            </div>
+            <label for="menu-toggle" class="menu-icon">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+            <nav class="main-nav">
+                <ul class="nav-list">
+                    <li><a href="/">Главная</a></li>
+                    <li><a href="/catalog/">Каталог</a></li>
+                    <li><a href="/favorites/">Избранное</a></li>
+                    <li><a href="/auth/register/">Регистрация</a></li>
+                    <li><a href="/about/">О нас</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <h1>SPORTSTYLE</h1>
+        <p>Одежда для тех, кто стремится к победе</p>
+        <a href="/catalog/" class="btn">Начать покупки</a>
+    </section>
+
+    <div class="container">
+        <h2 class="section-title">Основные линейки товаров</h2>
+        <div class="category-grid">
+            <div class="category-card">
+                <a href="/catalog/">
+                    <img src="{% static 'images/mens-category.jpg' %}" alt="Мужчинам">
+                    <h3>Мужчинам</h3>
+                </a>
+            </div>
+            <div class="category-card">
+                <a href="/catalog/">
+                    <img src="{% static 'images/womens-category.jpg' %}" alt="Женщинам">
+                    <h3>Женщинам</h3>
+                </a>
+            </div>
+            <div class="category-card">
+                <a href="/catalog/">
+                    <img src="{% static 'images/shoes-category.jpg' %}" alt="Обувь">
+                    <h3>Обувь</h3>
+                </a>
+            </div>
+            <div class="category-card">
+                <a href="/catalog/">
+                    <img src="{% static 'images/accessories-category.jpg' %}" alt="Аксессуары">
+                    <h3>Аксессуары</h3>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <footer class="page-footer">
+        <p>&copy; 2026 SPORTSTYLE. Все права защищены.</p>
+    </footer>
+
+    <a href="#" class="to-top">⬆</a>
+</body>
+</html>

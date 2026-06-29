@@ -1,0 +1,91 @@
+﻿{% load static %}
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>О нас - SPORTSTYLE</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+    <header class="page-header">
+        <input type="checkbox" id="menu-toggle">
+        <div class="header-content">
+            <div class="logo">
+                <a href="/"><span>SPORT</span><span>STYLE</span></a>
+            </div>
+            <label for="menu-toggle" class="menu-icon">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+            <nav class="main-nav">
+                <ul class="nav-list">
+                    <li><a href="/">Главная</a></li>
+                    <li><a href="/catalog/">Каталог</a></li>
+                    <li><a href="/favorites/">Избранное</a></li>
+                    <li><a href="/auth/register/">Регистрация</a></li>
+                    <li><a href="/about/">О нас</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <h1>Твой стиль победы</h1>
+        <p>SPORTSTYLE - это больше чем просто магазин спортивной одежды</p>
+    </section>
+
+    <div class="container">
+        <div class="about-content">
+            <div>
+                <h2>О компании</h2>
+                <p>SPORTSTYLE - это больше чем просто магазин спортивной одежды. Мы создаем экипировку, которая помогает спортсменам достигать новых высот с 2015 года.</p>
+                <p>Наша миссия - сделать спорт доступным и стильным для каждого. Мы тщательно отбираем материалы и следим за качеством каждого шва.</p>
+                <p>Присоединяйся к команде SPORTSTYLE и чувствуй себя уверенно в любой тренировке!</p>
+                <ul class="feature-list">
+                    <li>Качество превыше всего</li>
+                    <li>Инновации в каждой детали</li>
+                    <li>Забота о клиентах</li>
+                    <li>Экологичность производства</li>
+                    <li>Поддержка спорта</li>
+                </ul>
+                <a href="/catalog/" class="btn">В каталог</a>
+            </div>
+            <div>
+                <img src="{% static 'images/about-team.jpg' %}" alt="Наша команда">
+            </div>
+        </div>
+
+        <div class="section-block">
+            <h2>Наши достижения</h2>
+            <div class="category-grid">
+                <div class="category-card">
+                    <a href="#">
+                        <img src="{% static 'images/clients.jpg' %}" alt="Клиенты">
+                        <h3>Более 50 000 довольных клиентов</h3>
+                    </a>
+                </div>
+                <div class="category-card">
+                    <a href="#">
+                        <img src="{% static 'images/partners.jpg' %}" alt="Партнеры">
+                        <h3>Официальные партнеры спортивных мероприятий</h3>
+                    </a>
+                </div>
+                <div class="category-card">
+                    <a href="#">
+                        <img src="{% static 'images/delivery.jpg' %}" alt="Доставка">
+                        <h3>Доставка по всей России</h3>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="page-footer">
+        <p>&copy; 2026 SPORTSTYLE. Все права защищены.</p>
+    </footer>
+
+    <a href="#" class="to-top">⬆</a>
+</body>
+</html>
